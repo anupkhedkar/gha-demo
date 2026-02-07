@@ -1,0 +1,10 @@
+name: First Workflow
+on: workflow_dispatch
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Workflow Start
+      - run: echo "First Workflow Started"
+      - name: Print Workflow End
+      - run: echo "First Workflow Ended"
